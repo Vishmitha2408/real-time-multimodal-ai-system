@@ -1,0 +1,9 @@
+/* styles/globals.css */
+
+/* @tailwind directives removed because Tailwind CSS is not configured */
+
+body {
+  background-image: linear-gradient(to bottom right, #f0f9ff, #ffffff);
+  color: #1f2937;
+  font-family: 'Inter', sans-serif;
+}
