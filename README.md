@@ -29,5 +29,9 @@ Voice → Text → LLM → Response → Voice
 * 85–95% transcription accuracy
 * Low latency response system
 
+  ## Demo Screenshot
+
+![Project Screenshot](screenshot.png)
+
 ##  Author
 Vishmitha R K
